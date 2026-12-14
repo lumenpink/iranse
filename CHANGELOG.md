@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Fundação do repositório: README com a especificação de desenho do despachante.
 - Adequação à governança Lilya 2.3.0 (`.cccprc`, `.gost/profile.toml`, `.gost/metadata.json`, `.gost/delivery.toml`, licenças e VERSION).
+- Montagem normativa gerada pelo cccp versionada: `.gost/GOST.md` e `.gost/rules.toml` (Lilya 2.3.0).
+- Vitrine mínima em `site/` (página inicial e `_headers` de segurança) e banner institucional 1200×630 em `site/assets/banner.png`.
 
 ### Changed
+- `.gost/profile.toml` reescrito no formato plano canônico (campos na raiz, `url` só com a base), legível pelo parser do cccp; o formato anterior, com tabela `[profile]` e URL completa versionada, não era lido pela ferramenta.
 - Licença do código: GPL-3.0 substituída por Apache-2.0 (decisão da Lumen, 2026-12-14: peça de infra, prioridade à circulação; as licenças de logo e mídia seguem CC-BY-ND-4.0 e CC-BY-SA-4.0).
