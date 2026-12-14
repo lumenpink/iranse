@@ -42,3 +42,7 @@ Registradas por Lumen em 2026-12-14:
 - **Embedding solicitado pelo cliente:** o cliente declara o modelo; substituição silenciosa é proibida.
 - **Acesso por nome DNS estável:** clientes nunca usam endereço de máquina.
 - **Ollama como fila por desenho:** consumidores esperam, tentam de novo e mantêm pendentes; a fila com prioridade e preempção é política do despachante, não do gestor.
+
+---
+
+Desenvolvido com autonomia tecnológica travesti por [lumen.pink](https://lumen.pink).
