@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Adequação à governança Lilya 2.3.0 (`.cccprc`, `.gost/profile.toml`, `.gost/metadata.json`, `.gost/delivery.toml`, licenças e VERSION).
 - Montagem normativa gerada pelo cccp versionada: `.gost/GOST.md` e `.gost/rules.toml` (Lilya 2.3.0).
 - Vitrine mínima em `site/` (página inicial e `_headers` de segurança) e banner institucional 1200×630 em `site/assets/banner.png`.
+- CI de conformidade em `.forgejo/workflows/ci.yml` (imagem hermética `gost-ci-rust`, passo `cccp hook --install` após o clone por decisão da Lumen e auditoria `cccp check --strict`); a CI de código fica para o primeiro `Cargo.toml` (ticket #7).
 
 ### Changed
 - `.gost/profile.toml` reescrito no formato plano canônico (campos na raiz, `url` só com a base), legível pelo parser do cccp; o formato anterior, com tabela `[profile]` e URL completa versionada, não era lido pela ferramenta.
