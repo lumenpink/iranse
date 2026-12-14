@@ -1,6 +1,6 @@
 # Manifesto Declarativo de Continuous Deployment (CD) — Perfil Lilya
-# O servico roda no obizero atras do nome DNS estavel do despachante.
-# O campo healthz entra quando o nome DNS for criado (pendencia de infra).
+# O servico roda no obizero atras do nome DNS estavel iranse.lohn.in (acesso interno VPN).
 [services]
 stack = "iranse"
 node = "obizero"
+healthz = "https://iranse.lohn.in/healthz"
