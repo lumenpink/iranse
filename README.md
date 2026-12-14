@@ -1,6 +1,6 @@
 # Iransé
 
-**Iransé** (de *ìránṣẹ́*, iorubá: mensageiro, quem é enviado com uma incumbência e volta com a resposta) é o despachante de inferência local do ecossistema Tulipa: um intermediário entre os clientes internos e o gestor de modelos.
+**Iransé** (de *ìránṣẹ́*, iorubá: mensageiro, quem é enviado com uma incumbência e volta com a resposta)  — pronuncia-se **i-ran-XÉ** (o *ṣ* de *ìránṣẹ́* tem som de *x*, como em *xícara*, e a sílaba forte é a última)é o despachante de inferência local do ecossistema Tulipa: um intermediário entre os clientes internos e o gestor de modelos.
 
 Clientes como o Lauda (e futuros clientes de voz e de código) não falam com o gestor de modelos diretamente. Falam com o Iransé, que recebe o pedido, enfileira, despacha e devolve a resposta.
 
