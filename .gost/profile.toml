@@ -1,8 +1,8 @@
 # SSOT declarativa do perfil de governanca — Lilya 2.3.0
 # Campos normativos declarados exclusivamente aqui (sem GOSTVER nem .rules/):
-# url e version do perfil, languages do projeto e locales de documentacao.
-[profile]
-url = "https://lilya.2lp.in/2.3.0/RULES.md"
+# url (base) e version do perfil, languages do projeto e locales de documentacao.
+# Formato plano canonico: campos na raiz, como espera o parser ProfileConfig do cccp.
+url = "https://lilya.2lp.in"
 version = "2.3.0"
 languages = ["rust"]
 locales = ["pt-br"]
