@@ -1,0 +1,6 @@
+# Manifesto Declarativo de Continuous Deployment (CD) — Perfil Lilya
+# O servico roda no obizero atras do nome DNS estavel do despachante.
+# O campo healthz entra quando o nome DNS for criado (pendencia de infra).
+[services]
+stack = "iranse"
+node = "obizero"
