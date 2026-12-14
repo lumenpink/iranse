@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iransé — despachante de inferência local</title>
+<meta name="description" content="Iransé (i-ran-XÉ), de ìránṣẹ́, iorubá: mensageiro. Despachante de inferência local do ecossistema Tulipa: fila única com prioridades e preempção entre os clientes e o gestor de modelos.">
+<meta property="og:title" content="Iransé — despachante de inferência local">
+<meta property="og:description" content="Fila única com prioridades e preempção entre os clientes internos e o gestor de modelos (Ollama hoje, outro amanhã).">
+<meta property="og:image" content="assets/banner.png">
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 42rem; padding: 0 1rem; line-height: 1.55; color: #1c2430; background: #fdfcf9; }
+  h1 { font-size: 2.4rem; margin-bottom: 0.2rem; }
+  .sub { font-size: 1.15rem; color: #4a5568; margin-top: 0; }
+  .pron { color: #6b4fa1; font-weight: 600; }
+  img.banner { width: 100%; height: auto; border-radius: 8px; }
+  a { color: #5b3e99; }
+</style>
+</head>
+<body>
+<img class="banner" src="assets/banner.png" alt="Iransé — despachante de inferência local">
+<h1>Iransé</h1>
+<p class="sub">despachante de inferência local</p>
+<p><strong>Iransé</strong> (pronuncia-se <span class="pron">i-ran-XÉ</span>, de <em>ìránṣẹ́</em>, iorubá: mensageiro, quem é enviado com uma incumbência e volta com a resposta) é o intermediário entre os clientes internos do ecossistema Tulipa e o gestor de modelos.</p>
+<p>Quem pede inferência não fala com o gestor de modelos diretamente: fala com o Iransé, que recebe o pedido, enfileira, ordena por prioridade e devolve a resposta. Pedido interativo (conversa, voz) atravessa a fila; trabalho de fundo (embeddings, lote) espera e retoma. O gestor atrás — hoje o Ollama — é um adaptador substituível: trocar o gestor não muda nenhum cliente.</p>
+<p>O cliente declara o modelo que quer e a resposta carrega a identidade do modelo que gerou. O acesso é por um nome DNS estável, nunca pelo endereço da máquina da vez.</p>
+<p><a href="https://gambi.2lp.in/lumen/iranse">Repositório na Gambi</a></p>
+</body>
+</html>
