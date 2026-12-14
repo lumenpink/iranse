@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "iranse",
+  "title": "Iransé",
+  "site_type": "app",
+  "tagline": "Despachante de inferência local do ecossistema Tulipa",
+  "summary": "Fila única com prioridades e preempção entre os clientes internos e o gestor de modelos.",
+  "abstract": "O Iransé é o intermediário (despachante) entre os clientes internos do ecossistema Tulipa (Lauda e futuros clientes de voz e de código) e o gestor de modelos (Ollama hoje, outro amanhã). Mantém uma fila única com classes de prioridade — pedidos interativos atravessam, trabalhos de fundo esperam e retomam — e um contrato em que o cliente declara o modelo e a resposta carrega a identidade do modelo que gerou o resultado.",
+  "tags": [
+    "iranse",
+    "inference",
+    "queue",
+    "dispatcher",
+    "ollama",
+    "rust",
+    "tulipa"
+  ],
+  "icon": "✉️",
+  "theme": {
+    "bg_color": "#11111b",
+    "accent_color": "#f5c2e7"
+  }
+}
