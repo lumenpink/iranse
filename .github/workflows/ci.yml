@@ -32,6 +32,13 @@ jobs:
         with:
           fetch-depth: 0
 
+      # Passo so do espelho (contrato, ticket #17): em job de conteiner o
+      # safe.directory que o checkout registra vale so pra HOME temporaria
+      # dele; sem registrar de novo, o git do conteiner recusa o workspace
+      # por dubious ownership e o cccp nao encontra o repositorio.
+      - name: "Registrar workspace como safe.directory"
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
       # Mesmo passo do workflow canonico: instalar os hooks do Maestro logo
       # depois do clone para a KOLLONTAI-018 nao falhar no ambiente da CI.
       - name: "Instalar hooks do Maestro (KOLLONTAI-018)"

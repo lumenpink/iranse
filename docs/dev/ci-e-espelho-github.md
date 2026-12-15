@@ -25,17 +25,26 @@ externo de checks, alimentado por push mirror da Gambi
     da família gost-ci, publicada no GHCR com pull anônimo;
   - o job tem a guarda `if: github.server_url == 'https://github.com'`:
     se a Forgejo ler este arquivo pelo fallback, o job é pulado sem
-    custo, e a CI da Gambi não duplica.
+    custo, e a CI da Gambi não duplica;
+  - antes dos passos do canônico, um passo extra registra o workspace
+    como `safe.directory` do git (`git config --global --add
+    safe.directory "$GITHUB_WORKSPACE"`): em job de contêiner no GitHub
+    Actions, o registro que o `actions/checkout` faz vale só pra HOME
+    temporária dele, e sem este passo o git do contêiner recusa o
+    workspace por dubious ownership — foi a causa da falha do primeiro
+    run do piloto (ticket #17).
 
 ## Regra de sincronia
 
 Quem muda o job de conformidade muda os dois arquivos no mesmo ciclo,
-mantendo passos, comandos e ordem idênticos — fora as duas diferenças
-admitidas acima (host da imagem e a guarda).
+mantendo passos, comandos e ordem idênticos — fora as diferenças
+admitidas acima (host da imagem, a guarda e o passo de
+`safe.directory`).
 
 ## Registro
 
-Piloto executado no ticket #15 (2026-12-15): espelho sincronizado, CI da
-Gambi verde no PR e run do GitHub Actions verde disparado pelo push do
-espelho; as provas (SHAs e link do run) ficam no comentário de
-fechamento do ticket.
+Piloto executado no ticket #15 (2026-12-15): espelho sincronizado e CI
+da Gambi verde no PR; o primeiro run do GitHub Actions falhou no passo
+dos hooks por dubious ownership do workspace no contêiner, corrigido no
+ticket #17 com o passo de `safe.directory`. As provas (SHAs e links dos
+runs) ficam nos comentários de fechamento dos tickets #15 e #17.
