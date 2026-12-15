@@ -32,3 +32,10 @@ externo de checks, alimentado por push mirror da Gambi
 Quem muda o job de conformidade muda os dois arquivos no mesmo ciclo,
 mantendo passos, comandos e ordem idênticos — fora as duas diferenças
 admitidas acima (host da imagem e a guarda).
+
+## Registro
+
+Piloto executado no ticket #15 (2026-12-15): espelho sincronizado, CI da
+Gambi verde no PR e run do GitHub Actions verde disparado pelo push do
+espelho; as provas (SHAs e link do run) ficam no comentário de
+fechamento do ticket.
