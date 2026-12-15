@@ -43,7 +43,8 @@ admitidas acima (host da imagem, a guarda e o passo de
 
 ## Registro
 
-Piloto executado no ticket #15 (2026-12-15): espelho sincronizado, CI da
-Gambi verde no PR e run do GitHub Actions verde disparado pelo push do
-espelho; as provas (SHAs e link do run) ficam no comentário de
-fechamento do ticket.
+Piloto executado no ticket #15 (2026-12-15): espelho sincronizado e CI
+da Gambi verde no PR; o primeiro run do GitHub Actions falhou no passo
+dos hooks por dubious ownership do workspace no contêiner, corrigido no
+ticket #17 com o passo de `safe.directory`. As provas (SHAs e links dos
+runs) ficam nos comentários de fechamento dos tickets #15 e #17.
